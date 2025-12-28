@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Security Dashboard</title></head>
+<body>
+    <h1>Security Event Logs</h1>
+    <table border="1">
+        <tr><th>Log Entry</th></tr>
+        {% for log in logs %}
+        <tr><td>{{ log }}</td></tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
